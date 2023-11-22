@@ -1,7 +1,6 @@
 ![image](https://github.com/724thomas/Remodded_Doc/assets/113500771/c79d7004-7dc8-4b21-8038-64f2ed3becb9)
 
->>= 큐브 레시피
-
+# 큐브 레시피
 
 ![image](https://github.com/724thomas/Remodded_Doc/assets/113500771/485ca5af-cd63-4ce0-b7d0-6fed4dc007a1)
 
