@@ -8,11 +8,9 @@ https://github.com/724thomas/Remodded_Doc/assets/113500771/b7998dee-58d7-4193-81
 
 결론:
 
-클렌징과 메디테이션 오라는 기도 오라 회복량에 관여를 안한다.
+클렌징과 메디테이션 오라는 기도 오라 회복량에 관여를 안해요
 
 
+# **안.합.니.다.**
 
-
-![image](https://github.com/724thomas/Remodded_Doc/assets/113500771/745bc361-05e6-46b6-89ec-6bcf22bb764e)
-
-![image](https://github.com/724thomas/Remodded_Doc/assets/113500771/ca2aa440-e14d-4f96-9d1a-4b505de18d46)
+![image](https://github.com/724thomas/Remodded_Doc/assets/113500771/d2e4adac-c91a-4332-acf1-487d5e96c2e6)
