@@ -6,32 +6,34 @@ https://github.com/724thomas/Remodded_Doc/assets/113500771/684bfb1e-9192-493d-9a
 https://github.com/724thomas/Remodded_Doc/assets/113500771/3b80fb98-76f6-4ee3-9e7b-ceb72b2476ec
 
 # Link
-https://drive.google.com/file/d/1SP3lqFuexGlDFamqQgteTy48e9y_FOS8/view?usp=drive_link
+https://drive.google.com/file/d/1YOQZUq6S1W5w8Zch9bKt-cCMa1PAHlFa/view?usp=drive_link
 
 ### Storage Bag Autostacker Instruction:
-- 1: From top left corner of your inventory, write how many columns, rows of items to be stacked.
-- 2: Press "Start Qol Stack" button.
-- 3: Cube should only contain QOL storage bag.
-- 4: Open up inventory and cube. (Skip this if you have set command key set to "U")
-- 5: press "+" button on keyboard and it will start cubing items.
-- 6: Repeatable with multiple "+" key presses.
-- 7: Press "Stop Qol Stack" to end.
+- 1: Select your computer resolution.
+- 2: From top left corner of your inventory, write how many columns, rows of items to be stacked.
+- 3: Press "Start Qol Stack" button.
+- 4: Cube should only contain QOL storage bag.
+- 5: Open up inventory and cube. (Skip this if you have set command key set to "U")
+- 6: press "+" button on keyboard and it will start cubing items.
+- 7: Repeatable with multiple "+" key presses.
+- 8: Press "Stop Qol Stack" to end.
 
 ...
 - Put's everything into cube. So becareful to include some items in col*row area.
-- Currently works only on full windowed 1920x1080, 1600x900, 1366x768, 1280x720 resolution.
+- Currently works only on full windowed 2560x1440, 1920x1080, 1600x900, 1366x768, 1280x720 resolution.
 - Still few bugs.
 
 ### 창고 가방 오토스태커 설명서
-- 1: 인벤토리 왼쪽 위부터 저장될 아이템 범위를 Col, Row에 작성한다(숫자)
-- 2: Start Qol Stack 버튼을 누른다
-- 3: 큐브안에 창고 가방만 둔다.
-- 4: 인벤토리와 큐브를 열어둔다. (바로가기 키가 "U"로 등록되어 있다면 스킵)
-- 5: 키보드에 + 버튼을 누르면 큐빙이 시작된다.
-- 6: 종료하기전 + 버튼을 눌러 반복할 수 있다.
-- 7: Stop Qol Stack 버튼으로 종료한다.
+- 1: 컴퓨터 해상도를 선택한다.
+- 2: 인벤토리 왼쪽 위부터 저장될 아이템 범위를 Col, Row에 작성한다(숫자)
+- 3: Start Qol Stack 버튼을 누른다
+- 4: 큐브안에 창고 가방만 둔다.
+- 5: 인벤토리와 큐브를 열어둔다. (바로가기 키가 "U"로 등록되어 있다면 스킵)
+- 6: 키보드에 + 버튼을 누르면 큐빙이 시작된다.
+- 7: 종료하기전 + 버튼을 눌러 반복할 수 있다.
+- 8: Stop Qol Stack 버튼으로 종료한다.
 
 ...
 - 큐브안에 모든것을 넣기때문에, 지정해둔 범위안에 아이템을 둘때 조심해야한다.
-- 현재는 1920x1080, 1600x900, 1366x768, 1280x720 해상도이면서, 전체화면만 지원한다.
+- 현재는 2560x1440, 1920x1080, 1600x900, 1366x768, 1280x720 해상도이면서, 전체화면만 지원한다.
 - 버그가 존재한다.
