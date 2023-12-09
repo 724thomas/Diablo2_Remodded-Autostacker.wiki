@@ -14,7 +14,7 @@ https://github.com/724thomas/Remodded_Doc/assets/113500771/3b80fb98-76f6-4ee3-9e
 
 ...
 - Put's everything into cube. So becareful to include some items in col*row area.
-- Currently works only on 1920x1080 resolution.
+- Currently works only on full windowed 1920x1080, 1600x900, 1366x768, 1280x720 resolution.
 - Still few bugs.
 
 ### 창고 가방 오토스태커 설명서
@@ -27,5 +27,5 @@ https://github.com/724thomas/Remodded_Doc/assets/113500771/3b80fb98-76f6-4ee3-9e
 
 ...
 - 큐브안에 모든것을 넣기때문에, 지정해둔 범위안에 아이템을 둘때 조심해야한다.
-- 현재는 1920*1080 해상도, 전체화면만 지원한다.
+- 현재는 1920x1080, 1600x900, 1366x768, 1280x720 해상도이면서, 전체화면만 지원한다.
 - 버그가 존재한다.
