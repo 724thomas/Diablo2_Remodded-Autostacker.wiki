@@ -8,7 +8,6 @@ https://github.com/724thomas/Remodded_Doc/assets/113500771/3b80fb98-76f6-4ee3-9e
 # Link
 https://drive.google.com/file/d/1SP3lqFuexGlDFamqQgteTy48e9y_FOS8/view?usp=drive_link
 
-
 ### Storage Bag Autostacker Instruction:
 - 1: From top left corner of your inventory, write how many columns, rows of items to be stacked.
 - 2: Press "Start Qol Stack" button.
