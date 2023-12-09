@@ -13,7 +13,7 @@ https://drive.google.com/file/d/1SP3lqFuexGlDFamqQgteTy48e9y_FOS8/view?usp=drive
 - 2: Press "Start Qol Stack" button.
 - 3: Cube should only contain QOL storage bag.
 - 4: Open up inventory and cube. (Skip this if you have set command key set to "U")
-- 5: press "+" button on keyboard and wait.
+- 5: press "+" button on keyboard and it will start cubing items.
 - 6: Repeatable with multiple "+" key presses.
 - 7: Press "Stop Qol Stack" to end.
 
@@ -27,8 +27,8 @@ https://drive.google.com/file/d/1SP3lqFuexGlDFamqQgteTy48e9y_FOS8/view?usp=drive
 - 2: Start Qol Stack 버튼을 누른다
 - 3: 큐브안에 창고 가방만 둔다.
 - 4: 인벤토리와 큐브를 열어둔다. (바로가기 키가 "U"로 등록되어 있다면 스킵)
-- 5: 키보드에 + 버튼을 누르고 기다린다.
-- 6: 종료전 + 버튼을 눌러 반복할 수 있다.
+- 5: 키보드에 + 버튼을 누르면 큐빙이 시작된다.
+- 6: 종료하기전 + 버튼을 눌러 반복할 수 있다.
 - 7: Stop Qol Stack 버튼으로 종료한다.
 
 ...
