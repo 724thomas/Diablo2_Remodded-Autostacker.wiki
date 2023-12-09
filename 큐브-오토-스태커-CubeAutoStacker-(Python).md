@@ -1,0 +1,26 @@
+
+https://github.com/724thomas/Remodded_Doc/assets/113500771/684bfb1e-9192-493d-9a03-2e902ba9ce62
+
+Storage Bag Autostacker Instruction:
+- 1: From top left corner of your inventory, write how many columns, rows of items to be stacked.
+- 2: Press "Start Qol Stack" button.
+- 3: Open up inventory and cube with only QOL storage bag inside cube.
+- 4: press "+" button on keyboard and wait.
+- 5: Repeatable with multiple "+" key presses.
+- 6: Press "Stop Qol Stack" to end.
+    
+- Put's everything into cube. So becareful to include some items in col*row area.
+- Currently works only on 1920x1080 resolution.
+- Still few bugs.
+
+창고 가방 오토스태커 설명서
+- 1: 인벤토리 왼쪽 위부터 저장될 아이템 범위를 Col, Row에 작성한다(숫자)
+- 2: Start Qol Stack 버튼을 누른다
+- 3: 인벤토리와 큐브를 열어두고 창고 가방만 큐브안에 넣어둔다.
+- 4: 키보드에 + 버튼을 누르고 기다린다.
+- 5: 종료전 + 버튼을 눌러 반복할 수 있다.
+- 6: Stop Qol Stack 버튼으로 종료한다.
+
+- 큐브안에 모든것을 넣기때문에, 지정해둔 범위안에 아이템을 둘때 조심해야한다.
+- 현재는 1920*1080 해상도, 전체화면만 지원한다.
+- 버그가 존재한다.
