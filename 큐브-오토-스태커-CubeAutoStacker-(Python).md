@@ -19,7 +19,7 @@ https://drive.google.com/file/d/1smnkV4KvUpY8HUV0iT8t4DS2bql-pjm0/view?usp=drive
 - 8: **Press "Stop Qol Stack" to end.** (Otherwise, it will keep run in background)
 
 ...
-- First space in inventory always starts at top left. You should have your unwanted items moved to right or bottom
+- First space in inventory always starts at top left. You should have your all unwanted items moved to right or bottom
 - Put's everything into cube. So becareful to include some items in col*row area.
 - Currently works only on full windowed 2560x1440, 1920x1080, 1600x900, 1366x768, 1280x720 resolution.
 - Still few bugs.
