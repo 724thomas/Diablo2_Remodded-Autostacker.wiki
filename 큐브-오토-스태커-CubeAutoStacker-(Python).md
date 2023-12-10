@@ -19,6 +19,7 @@ https://drive.google.com/file/d/1smnkV4KvUpY8HUV0iT8t4DS2bql-pjm0/view?usp=drive
 - 8: **Press "Stop Qol Stack" to end.** (Otherwise, it will keep run in background)
 
 ...
+- First space in inventory always starts at top left. You should have your unwanted items moved to right or bottom
 - Put's everything into cube. So becareful to include some items in col*row area.
 - Currently works only on full windowed 2560x1440, 1920x1080, 1600x900, 1366x768, 1280x720 resolution.
 - Still few bugs.
@@ -34,6 +35,7 @@ https://drive.google.com/file/d/1smnkV4KvUpY8HUV0iT8t4DS2bql-pjm0/view?usp=drive
 - 8: **Stop Qol Stack 버튼으로 종료한다.** (안그러면 백그라운드에서 계속 실행된다.)
 
 ...
+- 왼쪽 상단을 기준으로 메크로가 움직이기때문에, 제외할 아이템들을 오른쪽 또는 아래쪽에 몰아놔야 한다.
 - 큐브안에 모든것을 넣기때문에, 지정해둔 범위안에 아이템을 둘때 조심해야한다.
 - 현재는 2560x1440, 1920x1080, 1600x900, 1366x768, 1280x720 해상도이면서, 전체화면만 지원한다.
 - 버그가 존재한다.
