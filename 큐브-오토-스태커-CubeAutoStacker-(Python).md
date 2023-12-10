@@ -16,7 +16,7 @@ https://drive.google.com/file/d/1smnkV4KvUpY8HUV0iT8t4DS2bql-pjm0/view?usp=drive
 - 5: Open up inventory and cube. (Skip this if you have set command key set to "U")
 - 6: press "+" button on keyboard and it will start cubing items.
 - 7: Repeatable with multiple "+" key presses.
-- 8: Press "Stop Qol Stack" to end.
+- 8: **Press "Stop Qol Stack" to end.** (Otherwise, it will keep run in background)
 
 ...
 - Put's everything into cube. So becareful to include some items in col*row area.
@@ -31,7 +31,7 @@ https://drive.google.com/file/d/1smnkV4KvUpY8HUV0iT8t4DS2bql-pjm0/view?usp=drive
 - 5: 인벤토리와 큐브를 열어둔다. (바로가기 키가 "U"로 등록되어 있다면 스킵)
 - 6: 키보드에 + 버튼을 누르면 큐빙이 시작된다.
 - 7: 종료하기전 + 버튼을 눌러 반복할 수 있다.
-- 8: Stop Qol Stack 버튼으로 종료한다.
+- 8: **Stop Qol Stack 버튼으로 종료한다.** (안그러면 백그라운드에서 계속 실행된다.)
 
 ...
 - 큐브안에 모든것을 넣기때문에, 지정해둔 범위안에 아이템을 둘때 조심해야한다.
