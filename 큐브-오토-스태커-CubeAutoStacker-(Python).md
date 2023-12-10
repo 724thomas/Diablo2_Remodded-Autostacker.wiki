@@ -6,7 +6,7 @@ https://github.com/724thomas/Remodded_Doc/assets/113500771/684bfb1e-9192-493d-9a
 https://github.com/724thomas/Remodded_Doc/assets/113500771/3b80fb98-76f6-4ee3-9e7b-ceb72b2476ec
 
 # Link
-https://drive.google.com/file/d/1YOQZUq6S1W5w8Zch9bKt-cCMa1PAHlFa/view?usp=drive_link
+https://drive.google.com/file/d/1KwPF5ZkdjFFxgkgitFhuhETcVLex1cF6/view?usp=sharing
 
 ### Storage Bag Autostacker Instruction:
 - 1: Select your computer resolution.
